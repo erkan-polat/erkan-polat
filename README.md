@@ -2,7 +2,6 @@
 <h3 align="center">I am a master student of mechatronic engineering</h3>
 
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=erkan-polat" alt="erkan-polat" /></a> </p>
 
 
 
