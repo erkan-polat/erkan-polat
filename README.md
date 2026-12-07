@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Erkan Polat</h1>
 <h3 align="center">I am a master student of mechatronic engineering</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=erkan-polat&label=Profile%20views&color=0e75b6&style=flat" alt="erkan-polat" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=erkan-polat" alt="erkan-polat" /></a> </p>
 
